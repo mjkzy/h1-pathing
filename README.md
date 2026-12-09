@@ -6,6 +6,12 @@ new features were only:
 - "auto link"
 - cluster link, which links numerous nodes in the area together with the one you're close to. this is used for pathing H1 Zombies better
 
+## best way to use/load in H1-Mod
+
+using the `/scr_load_csv_paths 1` command let's you hot load .csv every map load/restart *(including `/map_restart` commands)*. so when you create your nodes with this mod, you Save it ingame, and then do `/map_restart` to get your new pathnodes loaded.
+
+the **Path nodes** inside of the Debug imgui H1-Mod has will help you see those paths loaded by the engine, as well as node links
+
 ## how to path
 
 to give you a summary, H1 maps look like this with pathing:
